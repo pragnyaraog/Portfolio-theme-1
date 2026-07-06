@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Node.js logo">
+  <rect width="64" height="64" rx="12" fill="#0f172a"/>
+  <path d="M22 20h20l8 8v20l-8 8H22l-8-8V28l8-8Zm2 4-6 6v16l6 6h16l6-6V30l-6-6H24Z" fill="#4caf50"/>
+  <path d="M32 22v20m10-10H22" stroke="#f8fafc" stroke-width="3" stroke-linecap="round"/>
+</svg>
